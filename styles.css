@@ -208,7 +208,8 @@ a { color: inherit; }
 .calendar--jan .calendar__day { font-size: 64cqw; }
 .calendar--jan .calendar__dow { font-size: 8.7cqw; }
 
-.marking { background: #fff; color: var(--gray); font-size: 13px; padding: 22px 20px; }
+/* маркировка рекламы: строка над обложкой в ее цвет, светлым текстом, чтобы читалась */
+.adbar { display: flex; flex-wrap: wrap; gap: 0 16px; margin: 0; padding: 12px 28px 0; background: var(--tb); color: var(--lb); font: 400 12px/1.5 var(--font); }
 
 /* ---------- появление по прокрутке ---------- */
 .js [data-reveal] { opacity: 0; transform: translateY(28px); transition: opacity .7s ease, transform .7s ease; }
@@ -228,6 +229,7 @@ a { color: inherit; }
   .cover__curtain--l { transform: translateX(calc(-100% + 60px + var(--open, 0px) * -1)); }
   .cover__curtain--r { transform: translateX(calc(100% - 60px + var(--open, 0px))); }
   .cover__text { padding: 56px 72px 0; max-width: 720px; }
+  .adbar { padding: 14px 72px 0; }
   .lockup { height: 24px; } .lockup__nen { height: 20px; }
   .cover__title { font-size: 64px; }
   .cover__sub { font-size: 30px; }
@@ -376,7 +378,7 @@ a { color: inherit; }
   .epilogue__art .calendar--jan { left: 48.08%; top: 3.96%; width: 11.1%; }
   .epilogue__text { font-size: 30px; line-height: 41px; }
 
-  .marking { padding: 22px 120px; }
+  .adbar { padding: 14px 0 0 calc(max(0px, (100% - 1440px) / 2) + min(8.33vw, 120px)); }
 }
 
 @media (prefers-reduced-motion: reduce) {
